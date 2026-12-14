@@ -5,3 +5,5 @@ Dépôt de préparation à l'agrégation externe de physique-chimie (session 202
 ## Contenu
 
 - [`programme-2027/`](programme-2027/README.md) : programme officiel de la session 2027, options physique et chimie, retranscrit en Markdown avec les liens vers les PDF officiels.
+- [`rapports-de-jury/`](rapports-de-jury/README.md) : rapports de jury des options physique et chimie.
+- [`ressources/`](ressources/README.md) : cours et polycopiés PDF gratuits classés par thème du programme, sujets d'entraînement, et livres conseillés à acheter ou emprunter.
