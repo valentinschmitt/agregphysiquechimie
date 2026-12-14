@@ -5,7 +5,7 @@ Index des cours et polycopiés **légalement gratuits** utiles pour l'agrégatio
 Règles suivies :
 
 - On ne met ici que des documents mis en ligne par leurs auteurs ou leur établissement (universités, ENS, CNRS, HAL, licences libres). Aucune copie de livre commercial.
-- **Aucun PDF n'est copié dans ce dépôt** : il est public, et la plupart de ces documents n'ont pas de licence qui autorise la redistribution. Les liens pointent vers la source.
+- Le dépôt est public : on n'y copie que des PDF dont la licence autorise la redistribution. Seuls les cours de Jimmy Roussel (CC BY-NC 4.0) sont copiés, dans [`femto-physique/`](femto-physique/README.md). Pour tout le reste, les liens pointent vers la source.
 - La licence est indiquée quand elle a été vérifiée. « Lecture libre » veut dire gratuit à lire et télécharger, sans droit de redistribuer.
 
 Liens relevés en décembre 2026 (certains, issus de listes plus anciennes, peuvent avoir bougé). Les sites perso (`perso.ens-lyon.fr/...`) disparaissent parfois quand leur auteur quitte l'ENS : télécharger ce qui sert.
@@ -16,7 +16,7 @@ Liens relevés en décembre 2026 (certains, issus de listes plus anciennes, peuv
 
 | Ressource | Ce que c'est | Licence |
 |---|---|---|
-| [femto-physique.fr](https://femto-physique.fr/) (Jimmy Roussel, ex-prof de CPGE, ENSC Rennes) | Cours complets niveau CPGE/licence, en livres PDF : mécanique, thermo, physique statistique, optique, électrocinétique, fluides, outils mathématiques. | **CC BY-NC 4.0** (redistribuable hors usage commercial) |
+| [femto-physique.fr](https://femto-physique.fr/) (Jimmy Roussel, ex-prof de CPGE, ENSC Rennes) | Cours complets niveau CPGE/licence, en livres PDF : mécanique, thermo, physique statistique, électromagnétisme, optique, électrocinétique, fluides, outils mathématiques. **Copie locale des 10 PDF dans [`femto-physique/`](femto-physique/README.md).** | **CC BY-NC 4.0** (redistribuable hors usage commercial) |
 | [Cours de l'ENS (département de physique)](https://www.phys.ens.fr/en/article/some-old-courses-related-department-physics) | Polys historiques de L3/M1 : Raimond, Aslangul, Bocquet, Chevy, Haroche, Rabaud… | Lecture libre |
 | [Polys de TP de la prépa agrég de Montrouge](https://agreg.phys.ens.fr/) | Énoncés de TP par thème, très proches des montages. | Lecture libre |
 | [David Tong, Cambridge](https://www.damtp.cam.ac.uk/user/tong/teaching.html) | Notes de cours (anglais) d'une clarté rare, avec feuilles d'exercices. | Lecture libre |
@@ -29,7 +29,7 @@ Liens relevés en décembre 2026 (certains, issus de listes plus anciennes, peuv
 
 ### Mécanique (point, solide, analytique, relativité)
 
-- [Cours de mécanique classique](https://femto-physique.fr/mecanique/pdf/book_meca.pdf), J. Roussel (CC BY-NC 4.0). Niveau CPGE, très complet.
+- [Cours de mécanique classique](femto-physique/mecanique.pdf), J. Roussel (CC BY-NC 4.0). Niveau CPGE, très complet.
 - [Électromagnétisme et relativité](https://dep-phys.phys.ens.fr/sites/default/files/2024-02/J_M_Raimond_Emag_relat.pdf), J.-M. Raimond (ENS, ~340 p.). Mécanique analytique (lagrangien, hamiltonien), relativité restreinte, formalisme quadridimensionnel : couvre une grosse partie de l'annexe « Mécanique ».
 - [Cours de mécanique](https://lapth.cnrs.fr/~taillet/documents/cours_meca_111.pdf), R. Taillet (LAPTh, Université Savoie Mont Blanc).
 - D. Tong : [Dynamics and Relativity](https://www.damtp.cam.ac.uk/user/tong/teaching.html) et [Classical Dynamics](https://www.damtp.cam.ac.uk/user/tong/teaching.html) (anglais).
@@ -37,27 +37,27 @@ Liens relevés en décembre 2026 (certains, issus de listes plus anciennes, peuv
 
 ### Mécanique des fluides
 
-- [Cours de mécanique des fluides](https://femto-physique.fr/mecanique_des_fluides/pdf/book_mecaflu.pdf), J. Roussel.
+- [Cours de mécanique des fluides](femto-physique/mecanique-des-fluides.pdf), J. Roussel.
 - M. Rabaud, *Hydrodynamique* (L3) et *Fluides pour l'agrégation* : [anciens cours de l'ENS](https://www.phys.ens.fr/en/article/some-old-courses-related-department-physics).
 - D. Tong, [Fluid Mechanics](https://www.damtp.cam.ac.uk/user/tong/teaching.html) (anglais).
 
 ### Électromagnétisme
 
-- Cours d'électromagnétisme de J. Roussel : [femto-physique.fr, rubrique électromagnétisme](https://femto-physique.fr/electromagnetisme/em-conducteurs.php).
+- J. Roussel, cours d'électromagnétisme en deux parties : [partie 1](femto-physique/electromagnetisme-partie1.pdf) et [partie 2](femto-physique/electromagnetisme-partie2.pdf) (copies locales, CC BY-NC 4.0).
 - J.-M. Raimond, [Électromagnétisme et relativité](https://dep-phys.phys.ens.fr/sites/default/files/2024-02/J_M_Raimond_Emag_relat.pdf) : potentiels retardés, rayonnement, dipôle, milieux, propagation.
 - S. Haroche (*Électromagnétisme et optique*) et F. Chevy (*Relativité, électromagnétisme, rayonnement*) : [anciens cours de l'ENS](https://www.phys.ens.fr/en/article/some-old-courses-related-department-physics).
 - D. Tong, [Electromagnetism](https://damtp.cam.ac.uk/user/tong/em.html) (anglais, avec exercices).
 
 ### Optique
 
-- J. Roussel, [Optique géométrique](https://femto-physique.fr/optique/pdf/book-optgeo.pdf) et [Optique ondulatoire](https://femto-physique.fr/optique/pdf/book-optond.pdf).
+- J. Roussel, [Optique géométrique](femto-physique/optique-geometrique.pdf) et [Optique ondulatoire](femto-physique/optique-ondulatoire.pdf).
 - [Cours d'optique](https://www.enseignement.polytechnique.fr/profs/physique/Manuel.Joffre/onl/cours.pdf), M. Joffre (École polytechnique). Optique ondulatoire, cohérence, optique de Fourier.
 - [Cours d'interférences, L3 Paris-Saclay](https://hebergement.universite-paris-saclay.fr/l3papp/wp-content/uploads/2016/01/cours-1-interferences.pdf).
 - F. Chevy, *Optique* (L3) : [anciens cours de l'ENS](https://www.phys.ens.fr/en/article/some-old-courses-related-department-physics).
 
 ### Électrocinétique et électronique
 
-- J. Roussel, [Cours d'électrocinétique](https://femto-physique.fr/electrocinetique/pdf/cours-electrocinetique.pdf).
+- J. Roussel, [Cours d'électrocinétique](femto-physique/electrocinetique.pdf).
 - Polys de TP de Montrouge (voir [section 4](#4-montages-et-travaux-pratiques)) pour les amplificateurs, oscillateurs et asservissements.
 
 ### Mécanique quantique, physique atomique et subatomique
@@ -70,7 +70,7 @@ Liens relevés en décembre 2026 (certains, issus de listes plus anciennes, peuv
 
 ### Thermodynamique et physique statistique
 
-- J. Roussel, [Thermodynamique classique](https://femto-physique.fr/thermodynamique/pdf/book-thermo.pdf) et [Physique statistique](https://femto-physique.fr/physique_statistique/pdf/book-phystat.pdf).
+- J. Roussel, [Thermodynamique classique](femto-physique/thermodynamique.pdf) et [Physique statistique](femto-physique/physique-statistique.pdf).
 - L. Bocquet, *Cours de physique statistique L3* (2023) : [page du cours à l'ENS](https://dep-phys.phys.ens.fr/fr/article/cours-de-lyderic-bocquet), avec ses [TD corrigés de L3](https://www.phys.ens.fr/~lbocquet/TD-Ulm-L3-Phystat.pdf).
 - D. Tong, [Statistical Physics](https://www.damtp.cam.ac.uk/user/tong/statphys.html) et [Kinetic Theory](https://www.damtp.cam.ac.uk/user/tong/teaching.html) (anglais) : ensembles, statistiques quantiques, Bose-Einstein, transport.
 
@@ -81,7 +81,7 @@ Liens relevés en décembre 2026 (certains, issus de listes plus anciennes, peuv
 
 ### Outils mathématiques et mesure
 
-- J. Roussel, [Outils et méthodes scientifiques](https://femto-physique.fr/omp/pdf/book-OMP.pdf) : analyse dimensionnelle, incertitudes, outils mathématiques.
+- J. Roussel, [Outils et méthodes scientifiques](femto-physique/outils-et-methodes.pdf) : analyse dimensionnelle, incertitudes, outils mathématiques.
 - D. Tong, [Vector Calculus](https://www.damtp.cam.ac.uk/user/tong/teaching.html) (anglais).
 
 ---
