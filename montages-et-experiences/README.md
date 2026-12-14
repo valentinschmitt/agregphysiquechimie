@@ -10,7 +10,7 @@ Documents pour préparer l'épreuve de montage de l'option physique.
 - **Autrice** : Elise Declerck
 - **Date** : 1er juin 2021
 - **Format** : PDF de 109 pages, rédigé en LaTeX
-- **Source** : notes personnelles de l'autrice, non publiées en ligne à notre connaissance, transmises à Valentin et diffusées ici avec son accord.
+- **Source** : notes personnelles de l'autrice, non publiées en ligne à notre connaissance, transmises à Valentin et diffusées ici avec l'accord de l'autrice.
 
 Pour chaque montage, le document donne des références bibliographiques (BFR, Pérez, Bocquet-Faroux-Renault, etc.), une liste d'expériences avec le protocole, l'exploitation attendue (Tracker, QtiPlot, Igor) et des remarques pratiques.
 
