@@ -4,11 +4,13 @@ Documents pour préparer l'épreuve de montage de l'option physique.
 
 ## Montages 2021, Elise Declerck
 
+[PDF (15 Mo)](montages-2021-elise-declerck.pdf)
+
 - **Titre** : *Montages 2021*
 - **Autrice** : Elise Declerck
 - **Date** : 1er juin 2021
 - **Format** : PDF de 109 pages, rédigé en LaTeX
-- **Source** : document fourni par Valentin, non publié en ligne à notre connaissance. Notes personnelles sans licence de diffusion : le PDF n'est pas copié dans ce dépôt public.
+- **Source** : notes personnelles de l'autrice, non publiées en ligne à notre connaissance, transmises à Valentin et diffusées ici avec son accord.
 
 Pour chaque montage, le document donne des références bibliographiques (BFR, Pérez, Bocquet-Faroux-Renault, etc.), une liste d'expériences avec le protocole, l'exploitation attendue (Tracker, QtiPlot, Igor) et des remarques pratiques.
 
