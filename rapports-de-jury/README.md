@@ -6,6 +6,8 @@ Les années plus anciennes sont pour l'instant référencées par lien seulement
 
 Fichiers : `option-<physique|chimie>/rapport-jury-agreg-externe-<option>-<année>.pdf`
 
+Synthèse des reproches les plus fréquents du jury (2019-2026), classés par épreuve avec citations et conseils : [synthese-erreurs.md](synthese-erreurs.md).
+
 ## Option physique
 
 | Session | Fichier dans le dépôt | Source |
