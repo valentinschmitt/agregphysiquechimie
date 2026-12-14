@@ -8,7 +8,7 @@ Règles suivies :
 - **Aucun PDF n'est copié dans ce dépôt** : il est public, et la plupart de ces documents n'ont pas de licence qui autorise la redistribution. Les liens pointent vers la source.
 - La licence est indiquée quand elle a été vérifiée. « Lecture libre » veut dire gratuit à lire et télécharger, sans droit de redistribuer.
 
-Liens vérifiés en décembre 2026. Les sites perso (`perso.ens-lyon.fr/...`) disparaissent parfois quand leur auteur quitte l'ENS : télécharger ce qui sert.
+Liens relevés en décembre 2026 (certains, issus de listes plus anciennes, peuvent avoir bougé). Les sites perso (`perso.ens-lyon.fr/...`) disparaissent parfois quand leur auteur quitte l'ENS : télécharger ce qui sert.
 
 ---
 
